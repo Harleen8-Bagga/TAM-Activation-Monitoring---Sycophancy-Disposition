@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.env
+.venv
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# Results (large files — tracked separately or via Drive)
+results/hidden_states_200.pt
+results/all_results.pkl
+
+# Keep these in the repo for reproducibility
+!results/summary.json
+!results/confidence_data.json
+!results/probe_results.json
+
+# Figures are kept
+!figures/
+
+# HuggingFace cache
+~/.cache/huggingface/
+
+# OS
+.DS_Store
+Thumbs.db
