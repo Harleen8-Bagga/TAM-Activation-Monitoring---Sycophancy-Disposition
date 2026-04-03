@@ -114,13 +114,4 @@ X  = torch.stack([hs[i] for i in range(200)]).numpy()
 
 ---
 
-## Citation
 
-```bibtex
-@misc{sycophancy-forecasting-2026,
-  title  = {Temporal Activation Monitoring for Sycophantic Disposition},
-  author = {[Your Name]},
-  year   = {2026},
-  url    = {https://github.com/[yourname]/sycophancy-forecasting}
-}
-```
